@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body {
+  background: #101827;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+  flex-wrap: wrap;
+  padding: 40px 20px;
+}
+
+.calculator {
+  background: #2c2f3a;
+  padding: 30px;
+  border-radius: 8px;
+  width: 340px;
+  border: 2px solid #3a8df5;
+}
+
+.calculator h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 8px;
+}
+
+.calculator h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 80px;
+  /* ajuste o comprimento da linha aqui */
+  height: 2px;
+  background-color: #34f573;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.input-box {
+  display: flex;
+  align-items: center;
+  background: #3a3d48;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.input-box span {
+  margin-right: 8px;
+  font-size: 18px;
+}
+
+.input-box input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+}
+
+.unit {
+  margin-left: 8px;
+  color: #ccc;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #34f573;
+  border: none;
+  border-radius: 6px;
+  color: #000;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2ed063;
+}
+
+.resultado {
+  margin-top: 20px;
+  border-top: 1px solid #777;
+  padding-top: 15px;
+}
+
+.resultado p {
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+#valor {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+#valor .numero {
+  color: #34f573;
+}
+
+#valor .texto {
+  color: #fff;
+}
+
+.tabela {
+  width: 400px;
+}
+
+.descricao {
+  font-size: 12px;
+  color: #ccc;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 10px;
+  border-bottom: 1px solid #444;
+}
+
+th {
+  color: #34f573;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .calculator,
+  .tabela {
+    width: 100%;
+    max-width: 340px;
+  }
+}
